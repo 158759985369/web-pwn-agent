@@ -1,7 +1,0 @@
-{
-  "target": "http://127.0.0.1:5000",
-  "scenario_hint": "",
-  "findings": [],
-  "status": "extraction_failed",
-  "error": "Unsupported profile hint: bad_hint"
-}

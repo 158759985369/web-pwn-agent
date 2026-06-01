@@ -46,6 +46,7 @@
 | E-024 | Current-code URL-driven bad-profile validation no longer writes `external_evidence_bundle` or artifact path metadata into `web_recon.json`, but the final report summary still says it captures external evidence ingestion. | runs_test_debug/phase3-current-review/20260601-145804-upload_to_native_parser | The data payload issue is fixed; one report summary string is now semantically stale for URL-driven runs. |
 | E-025 | Full repository test suite reports 92 passing tests after the report summary wording fix. | `python -m pytest -q` | The source-neutral report summary wording is covered without regressing the staged runtime. |
 | E-026 | Fresh URL-driven bad-profile validation report now says it captures evidence preparation and does not contain `external evidence ingestion`. | runs_test_debug/phase3-report-summary-review/20260601-154118-upload_to_native_parser | The final report wording now matches both external evidence and URL-driven evidence paths. |
+| E-027 | Git handoff cleanup found generated run artifacts, root demo artifacts, pytest/Python caches, and `*.pyc` files tracked in the initial local commit. | `git ls-files`, `git status --short` | These files should be removed from the repository before pushing to GitHub, and future generated outputs should be ignored. |
 
 ## Hypotheses
 
@@ -86,6 +87,7 @@
 | A-022 | Reviewed current Phase 3 follow-up fix output. | Full pytest still passed, and a fresh URL-driven bad-profile CLI run confirmed the cleaned `web_recon.json`; review found one stale final-report summary phrase. | runs_test_debug/phase3-current-review/20260601-145804-upload_to_native_parser |
 | A-023 | Fixed stale final-report summary wording. | The P0 report summary now uses source-neutral evidence preparation wording instead of claiming external evidence ingestion for every run. | tools/report_generator.py, tests/test_report_generator.py |
 | A-024 | Reviewed the report wording fix. | Focused report-generator test, full pytest suite, and a fresh URL-driven bad-profile CLI run passed; the generated report no longer contains the stale phrase. | runs_test_debug/phase3-report-summary-review/20260601-154118-upload_to_native_parser |
+| A-025 | Cleaned repository handoff artifacts. | Added `.gitignore` and removed generated `artifacts/`, `runs/`, `runs_test_debug/`, `.pytest_cache/`, `__pycache__/`, and tracked `*.pyc` files from the working tree. | .gitignore, git status |
 
 ## Failed Attempts
 
@@ -121,6 +123,7 @@
 | AR-014 | Phase 3 follow-up review tests | tests/test_phase1_state_integration.py, tests/test_stage_contracts.py | Locks URL-driven evidence semantics and stable collection/extraction contract keys. |
 | AR-015 | Current review validation run | runs_test_debug/phase3-current-review/20260601-145804-upload_to_native_parser | Confirms the current URL-driven bad-profile output and exposes the remaining stale report summary wording. |
 | AR-016 | Report summary review validation run | runs_test_debug/phase3-report-summary-review/20260601-154118-upload_to_native_parser | Confirms the generated URL-driven report now uses source-neutral evidence preparation wording. |
+| AR-017 | Handoff cleanup ignore file | .gitignore | Prevents generated run outputs, root artifacts, caches, and local environment files from being re-added accidentally. |
 
 ## Open Questions
 
