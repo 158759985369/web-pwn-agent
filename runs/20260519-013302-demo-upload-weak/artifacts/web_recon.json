@@ -1,0 +1,53 @@
+{
+  "target": "http://127.0.0.1:5000",
+  "scheme": "http",
+  "host": "127.0.0.1:5000",
+  "path": "/",
+  "notes": [
+    "Record the authorization scope before active testing.",
+    "Capture route observations, upload points, and auth boundaries as artifacts.",
+    "Do not escalate into bridge analysis without a confirmed Web-side finding."
+  ],
+  "next_questions": [
+    "Which routes or parameters are observable?",
+    "Is there evidence of file upload, file read, SSRF, or RCE behavior?",
+    "What backend clues can be justified from responses or leaked assets?"
+  ],
+  "findings": [
+    {
+      "finding_type": "upload",
+      "evidence_text": "Upload succeeded, but no parser-like processing behavior was observed.",
+      "confidence": "low",
+      "artifact_path": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\generated\\raw_response_weak.json",
+      "source_stage": "Web Recon",
+      "indicators": {
+        "conversion_behavior_seen": false,
+        "file_processing_delay_seen": false,
+        "parser_error_seen": false
+      },
+      "suggested_target": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\app\\processor\\native_parser.bin",
+      "state_evidence_id": "E-001"
+    }
+  ],
+  "findings_source": "external_evidence",
+  "external_evidence_bundle": {
+    "target": "http://127.0.0.1:5000",
+    "scenario_hint": "upload_to_native_parser",
+    "findings": [
+      {
+        "finding_type": "upload",
+        "evidence_text": "Upload succeeded, but no parser-like processing behavior was observed.",
+        "confidence": "low",
+        "artifact_path": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\generated\\raw_response_weak.json",
+        "source_stage": "Web Recon",
+        "indicators": {
+          "conversion_behavior_seen": false,
+          "file_processing_delay_seen": false,
+          "parser_error_seen": false
+        },
+        "suggested_target": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\app\\processor\\native_parser.bin",
+        "state_evidence_id": "E-001"
+      }
+    ]
+  }
+}

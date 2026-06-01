@@ -1,0 +1,4 @@
+This is a minimal demo upload sample used to exercise the upload-to-parser workflow.
+
+The content itself does not need to be malicious.
+It only needs to travel through the Web upload flow into the parser-like backend.

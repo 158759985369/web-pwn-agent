@@ -1,0 +1,42 @@
+{
+  "target_kind": "parser",
+  "target_path_or_endpoint": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\app\\processor\\native_parser.bin",
+  "exists": true,
+  "basic_metadata": {
+    "path": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\app\\processor\\native_parser.bin",
+    "exists": true,
+    "size_bytes": 74,
+    "suffix": ".bin",
+    "platform_hint": "Windows",
+    "notes": [
+      "Confirm how this object became reachable from the Web layer.",
+      "Record hashes or provenance later if reproducibility requires them.",
+      "This metadata alone is not enough to claim exploitability."
+    ]
+  },
+  "protection_summary": {
+    "checksec_available": true,
+    "checksec_result": {
+      "command": [
+        "C:\\Users\\sliverhand\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\checksec.EXE",
+        "--file",
+        "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\app\\processor\\native_parser.bin"
+      ],
+      "returncode": 0,
+      "stdout": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\examples\\demo_upload_to_native_parser\\app\\processor\\native_parser.bin: Magic number does not match",
+      "stderr": "",
+      "cwd": null
+    },
+    "note": ""
+  },
+  "triage_notes": [
+    "Target classified heuristically as `parser`.",
+    "This is an MVP-level triage profile, not a deep exploitability assessment.",
+    "The target hint suggests a parser or converter surface exposed through content processing."
+  ],
+  "limitations": [],
+  "recommended_next_step": "Extend triage with crash, parser, or protocol analysis artifacts.",
+  "scenario": "upload_to_native_parser",
+  "target": "http://127.0.0.1:5000",
+  "selected_bridge": "upload_to_native_parser"
+}

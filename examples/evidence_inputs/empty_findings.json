@@ -1,0 +1,5 @@
+{
+  "target": "http://demo.lab.local",
+  "scenario_hint": "upload_to_native_parser",
+  "findings": []
+}

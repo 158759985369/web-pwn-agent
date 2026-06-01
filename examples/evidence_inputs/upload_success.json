@@ -1,0 +1,17 @@
+{
+  "target": "http://demo.lab.local",
+  "scenario_hint": "upload_to_native_parser",
+  "findings": [
+    {
+      "finding_type": "upload",
+      "evidence_text": "Observed upload processing behavior that triggered conversion-like server-side work.",
+      "confidence": "medium",
+      "artifact_path": "artifacts/upload_request_01.json",
+      "source_stage": "Web Recon",
+      "indicators": {
+        "conversion_behavior_seen": true,
+        "file_processing_delay_seen": true
+      }
+    }
+  ]
+}

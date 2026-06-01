@@ -1,0 +1,37 @@
+{
+  "target": "http://demo.lab.local",
+  "scheme": "http",
+  "host": "demo.lab.local",
+  "path": "/",
+  "notes": [
+    "Record the authorization scope before active testing.",
+    "Capture route observations, upload points, and auth boundaries as artifacts.",
+    "Do not escalate into bridge analysis without a confirmed Web-side finding."
+  ],
+  "next_questions": [
+    "Which routes or parameters are observable?",
+    "Is there evidence of file upload, file read, SSRF, or RCE behavior?",
+    "What backend clues can be justified from responses or leaked assets?"
+  ],
+  "findings": [
+    {
+      "finding_type": "upload",
+      "evidence_text": "Observed an upload behavior that appears to trigger server-side file processing.",
+      "confidence": "medium",
+      "artifact_path": "C:\\Users\\sliverhand\\Desktop\\web-pwn-agent\\runs\\20260518-135008-evidence-bridge-upload\\artifacts\\web_recon.json",
+      "source_stage": "Web Recon",
+      "indicators": {
+        "accepted_extensions": [
+          "jpg",
+          "png"
+        ],
+        "content_type_behavior": "multipart/form-data accepted",
+        "parser_error_seen": false,
+        "conversion_behavior_seen": true,
+        "file_processing_delay_seen": true,
+        "worker_or_queue_hint_seen": false
+      },
+      "state_evidence_id": "E-001"
+    }
+  ]
+}

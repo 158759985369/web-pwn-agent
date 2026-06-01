@@ -1,0 +1,14 @@
+{
+  "target": "http://demo.lab.local",
+  "scenario_hint": "upload_to_native_parser",
+  "evidence_count": 0,
+  "analyzed_finding_types": [],
+  "candidates": [],
+  "selected_bridge": null,
+  "status": "no_confident_bridge",
+  "reason": "No bridge rule had enough supporting evidence.",
+  "recommended_next_evidence": [
+    "No structured Web findings were available yet for scenario hint `upload_to_native_parser`.",
+    "Collect route-level observations, request/response artifacts, and one bridge-relevant Web finding before attempting Pwn triage."
+  ]
+}

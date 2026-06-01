@@ -1,0 +1,19 @@
+{
+  "target": "http://127.0.0.1:5000",
+  "profile": "",
+  "status": "collection_planning_failed",
+  "requests_made": 0,
+  "artifacts": [],
+  "error": "Unsupported profile hint: bad_hint",
+  "strategy": {
+    "target": "http://127.0.0.1:5000",
+    "status": "strategy_selection_failed",
+    "error": "Unsupported profile hint: bad_hint",
+    "notes": [
+      "Strategy selection failed closed before Web collection."
+    ]
+  },
+  "notes": [
+    "Collection stopped before issuing any requests."
+  ]
+}

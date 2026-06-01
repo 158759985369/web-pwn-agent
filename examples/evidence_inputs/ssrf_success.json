@@ -1,0 +1,20 @@
+{
+  "target": "http://demo.lab.local",
+  "scenario_hint": "ssrf_to_internal_pwn",
+  "findings": [
+    {
+      "finding_type": "ssrf",
+      "evidence_text": "Observed SSRF reachability to a private network address with a non-HTTP service response.",
+      "confidence": "medium",
+      "artifact_path": "artifacts/ssrf_probe_01.json",
+      "source_stage": "Web Recon",
+      "indicators": {
+        "internal_host_reached": true,
+        "private_ip_seen": true,
+        "service_banner_seen": true,
+        "non_http_response_seen": true,
+        "protocol_hint": "custom tcp banner"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "target": "http://demo.lab.local",
+  "scenario_hint": "upload_to_native_parser",
+  "evidence_count": 1,
+  "analyzed_finding_types": [
+    "upload"
+  ],
+  "candidates": [],
+  "selected_bridge": null,
+  "status": "no_confident_bridge",
+  "reason": "No bridge rule had enough supporting evidence.",
+  "recommended_next_evidence": [
+    "Look for parser-like error responses, conversion behavior, or worker hints after upload.",
+    "Preserve upload samples and processing-related output."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "target": "http://demo.lab.local",
+  "scenario_hint": "upload_to_native_parser",
+  "findings": [
+    {
+      "finding_type": "upload",
+      "evidence_text": "Observed an upload endpoint, but there was no clear evidence of downstream processing.",
+      "confidence": "low",
+      "artifact_path": "artifacts/upload_request_weak.json",
+      "source_stage": "Web Recon",
+      "indicators": {
+        "conversion_behavior_seen": false,
+        "file_processing_delay_seen": false,
+        "parser_error_seen": false,
+        "worker_or_queue_hint_seen": false
+      }
+    }
+  ]
+}
